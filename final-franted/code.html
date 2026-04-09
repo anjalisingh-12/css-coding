@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Rural Skill Matching Platform</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>AI Based Rural Skill Matching Platform</h1>
+
+    <div class="card">
+        <h2>Worker Skills</h2>
+        <input type="text" id="workerSkills" placeholder="e.g. farming, tailoring, driving">
+    </div>
+
+    <div class="card">
+        <h2>Job Required Skills</h2>
+        <input type="text" id="jobSkills" placeholder="e.g. farming, machine handling">
+    </div>
+
+    <button onclick="matchSkills()">Match Skills</button>
+
+    <div class="result" id="result"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

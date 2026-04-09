@@ -1,0 +1,75 @@
+
+    /* here we can marge the same propertry of other class in one <p> .beacuse the <P> is similar for all in the classes of style */
+
+    P{
+       font-family: arial;
+        margin-top: 0px; 
+    }
+
+    .video-title{
+        /* font-family: arial; */
+        font-size:20px;
+        color :black;
+        width: 480px;
+        font-weight:bold;
+        line-height: 24px;
+        margin-bottom: 5px;   
+    }
+
+    .video-stats{
+        /* font-family: arial; */
+         font-size:14px;
+         color:gray;
+          /* margin-top: 0px; */
+         margin-bottom:15px;
+    }
+
+    .video-author{
+         /* font-family: arial; */
+         font-size:14px;
+         color:gray;
+         margin-bottom: 24px; 
+         /* margin-top: 0px; */
+    }
+
+    .video-discription{
+          /* font-family: arial; */
+         font-size:14px;
+         color:gray;
+         width:300px;
+         margin-bottom: 99px; 
+
+         /* margin-top: 0px; */
+    }
+
+    .apple-text{
+        margin-top: 0px;
+        font-family: Arial;
+        font-size:13px;
+        background-color:rgb(251, 45, 45);
+        color:white;
+        font-style: center;
+        padding:20px;
+    }
+
+    .span-example{
+        color:blueviolet;
+         
+    }
+
+    .span-example:hover{
+      text-decoration: underline ;
+      cursor:pointer;
+       /* (cursor: pointer; is used to point by the hand-fingure.) */
+    }
+
+    .shop-link{
+        cursor: pointer;
+        /* (cursor: pointer; is used to point by the hand-fingure.) */
+        /* margin-left:12px; */
+    }
+
+    .shop-link:hover{
+        text-decoration: underline ;
+    }
+

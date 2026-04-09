@@ -1,0 +1,27 @@
+
+     p{
+        background-color :blueviolet ;
+    }
+        h1{
+             color : red;
+        }
+    
+        p{
+            color:brown;
+        }
+        #article1{
+            background-color :rgb(25, 135, 135);
+        }
+        .paraclass{
+            background-color:yellowgreen;
+             font-size:smaller;
+             text-align :center;
+        }
+        /* p,article{
+            width:1000px;
+        } */
+
+        p,paraclass{
+            text-align :center;
+            
+        }
